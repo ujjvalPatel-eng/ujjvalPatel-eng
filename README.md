@@ -163,18 +163,24 @@ Pureskill IT Training Academy
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+\<p align="center">   \<img     src="[https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)"     alt="GitHub Stats"     width="48%"   />   \<img     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"     alt="Top Languages"     width="48%"   /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+\<p align="center">   \<img     src="[https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)"     alt="GitHub Contribution Streak"     width="70%"   /> \</p>
 
 ---
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=tokyo-night\&hide_border=true)"
+&#x20;   alt="GitHub Contribution Activity Graph"
+&#x20;   width="100%"
+&#x20; />
+\</p>
+
 
 ## 🤝 Let's Connect
 
