@@ -163,14 +163,6 @@ Pureskill IT Training Academy
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">  <img     src="[https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)"     alt="GitHub Stats"     width="48%"   />   <img     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"     alt="Top Languages"     width="48%"   /> </p>
-
-<p align="center">   <img     src="[https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)"     alt="GitHub Contribution Streak"     width="70%"   /> </p>
-
----
-
 ## 📈 Contribution Activity
 
 <p align="center">
