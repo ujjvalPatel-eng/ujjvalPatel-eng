@@ -159,12 +159,6 @@ Pureskill IT Training Academy
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjvalPatel-eng&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" width="100%"/>
-</p>
-
 ## Let's Connect
 
 <p align="center">
