@@ -38,7 +38,7 @@
 <tr>
 <td width="62%" valign="middle">
 
-Hey there,
+Hello,
 
 I'm **Ujjval Patel**, a Computer Engineering graduate and aspiring Data Analyst focused on transforming raw data into clear, actionable business insights.
 
@@ -212,7 +212,7 @@ Explored retail transactions to understand regional sales, product performance, 
 
 ### Power BI Data Analytics Project
 
-<a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View HR Analytics Dashboard project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Power BI Data Analytics project"/></a>
 
 Developed a Power BI report demonstrating data preparation, data modeling, DAX calculations, and interactive visualization.
 
@@ -236,7 +236,7 @@ Developed a Power BI report demonstrating data preparation, data modeling, DAX c
 
 ### Delivery Delay Analysis
 
-<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Service Ticket Data Analysis project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Delivery Delay Analysis project"/></a>
 
 Analyzed delivery records and route lookup data to explore delivery performance and delay patterns.
 
@@ -259,7 +259,7 @@ Analyzed delivery records and route lookup data to explore delivery performance 
 
 ### Excel Data Intelligence Dashboard
 
-<a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Banking Analytics Dashboard project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Excel Data Intelligence Dashboard project"/></a>
 
 Built an Excel dashboard to analyze customer transactions and summarize sales and customer insights.
 
@@ -339,7 +339,7 @@ April 2018 – June 2019
 
 <br/><br/>
 
-<sub><b>CERTIFICATION & TRAINING</b></sub>
+<sub><b>CERTIFICATIONS & TRAINING</b></sub>
 
 ### IMS Certification
 **Pureskill IT Training Academy**
