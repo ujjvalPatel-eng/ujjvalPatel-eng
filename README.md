@@ -1,173 +1,401 @@
-# Ujjval Patel | Data Analyst
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Ujjval%20Patel&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python&descSize=17&descAlignY=55" width="100%"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071E26,28:0D3B45,55:137C8B,78:3FA7A3,100:F2B880&height=290&section=header&text=UJJVAL%20PATEL&fontSize=58&fontColor:F2E9D8&fontAlignY=38&desc=DATA%20ANALYTICS%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=14&descAlignY=58&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/ujjvalPatel-eng"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=22&duration=2800&pause=900&color=3FA7A3&center=true&vCenter=true&width=700&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
 
----
+<br/><br/>
 
-## About Me
+<img src="https://img.shields.io/badge/ASPIRING%20DATA%20ANALYST-071E26?style=flat-square&labelColor=071E26&color=137C8B" alt="Aspiring Data Analyst"/>
+<img src="https://img.shields.io/badge/COMPUTER%20ENGINEERING%20GRADUATE-071E26?style=flat-square&labelColor=071E26&color=3FA7A3" alt="Computer Engineering Graduate"/>
+<img src="https://img.shields.io/badge/SURAT%20%·%20GUJARAT-071E26?style=flat-square&labelColor=071E26&color=F2B880" alt="Surat Gujarat"/>
 
-- Computer Engineering Graduate
-- Aspiring Data Analyst
-- Surat, Gujarat, India
-- Passionate about transforming data into actionable insights
-- Interested in Business Intelligence and Data Visualization
-- Continuously improving analytical and technical skills
-- Focused on solving real-world business problems through data
+<br/><br/>
 
----
+<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F2E9D8?style=for-the-badge&logo=github&logoColor=071E26&labelColor=F2E9D8&color=F2E9D8" alt="Explore my work"/></a>
+<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Connect on LinkedIn"/></a>
+<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email me"/></a>
 
-## Tech Stack
+<br/><br/>
 
-### Data Analytics and Business Intelligence
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Animated visual"/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Power%20BI-F1C40F?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=powerbi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20Query-5B2C6F?style=for-the-badge&logo=microsoft&logoColor=white"/>
-</p>
+</div>
 
-### Programming and Data Manipulation
+<br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071E26,50:0D3B45,100:137C8B&height=75&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT%20ME&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 01 — About Me"/>
 
-### Other Technical Skills
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Red%20Hat%20Linux-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Cleaning-2ECC71?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/EDA-3498DB?style=for-the-badge"/>
-</p>
+### The Person Behind the Data
 
----
+<sub>Curiosity is the starting point. Data is the story. Insights are the outcome.</sub>
 
-## Featured Data Analytics Projects
+</div>
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%">
+<td width="62%" valign="middle">
 
-### Service Ticket Data Analysis
+Hey there,
 
-**Tools:** Python, Pandas, NumPy, Matplotlib, SQL
+I'm **Ujjval Patel**, a Computer Engineering Graduate and aspiring Data Analyst with a growing expertise in data analytics and business intelligence.
 
-- Analyzed service ticket data
-- Cleaned and combined datasets
-- Visualized monthly delay trends
-- Evaluated resolution time and customer satisfaction
+I enjoy working with data to uncover patterns, understand business performance, and turn raw information into meaningful insights. My analytical toolkit includes **Python, SQL, Microsoft Excel, Power BI, DAX, and Power Query**.
 
-</td>
-<td width="50%">
-
-### HR Analytics Dashboard
-
-**Tools:** Power BI, DAX, Excel
-
-- Analyzed employee hiring and attrition
-- Explored workforce and tenure trends
-- Created HR KPI measures
-- Designed interactive dashboards
+I am continuously learning, strengthening my analytical skills, and exploring ways to solve real-world business problems through data-driven thinking.
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="38%" valign="middle" align="center">
 
-### Banking Analytics Dashboard
+<img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="230" alt="Person working on a laptop"/>
 
-**Tools:** Power BI, DAX, Power Query
+<br/><br/>
 
-- Analyzed deposits and transactions
-- Tracked targets and achievement metrics
-- Developed interactive KPI visuals
-- Summarized banking performance
+<sub><b>ROLE</b></sub><br/>
+Aspiring Data Analyst
 
-</td>
-<td width="50%">
+<br/><br/>
+<sub><b>LOCATION</b></sub><br/>
+Surat, Gujarat, India
 
-### Retail Sales Analysis
+<br/><br/>
+<sub><b>EDUCATION</b></sub><br/>
+B.E. Computer Engineering
 
-**Tools:** SQL, Excel, Power BI
-
-- Analyzed regional and product sales
-- Evaluated monthly sales trends
-- Compared online and offline channels
-- Built business performance dashboards
+<br/><br/>
+<sub><b>FOCUS</b></sub><br/>
+Analytics · BI · Visualization
 
 </td>
 </tr>
 </table>
 
-> Project titles can be replaced with links to their respective repositories when available.
+<br/>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:3FA7A3&height=75&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 02 — Tech Universe"/>
 
-## Professional Experience
+<div align="center">
 
-### Web Developer Intern — ATinfotech
+### My Tech Universe
 
-**January 2024 – April 2024 | Surat, Gujarat**
+<sub>Tools are the medium · Analytical thinking is the superpower</sub>
 
-- Contributed to the development of Hnews Surat
-- Worked on backend development using PHP and MySQL
+<br/><br/>
 
-### Technical Training — Toshal Infotech Pvt. Ltd.
+</div>
 
-**September 2024 – March 2025**
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
 
-- Trained in React.js, Ant Design, MUI, Redux Toolkit, and React Query
-- Developed a ticket-raising page using React.js
-- Applied technical concepts in practical projects
+<sub><b>PROGRAMMING & DATA</b></sub>
 
----
+<br/><br/>
 
-## Education
+<img height="44" src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=dark" alt="Python, MySQL, Git, GitHub"/>
 
-| Qualification | Institution | Details |
-|---|---|---|
-| B.E. Computer Engineering | Bhagwan Mahavir College of Engineering and Technology | CGPA: 7.38 |
-| HSC | Bhulka Vihar School | 2018–2019 |
+<br/><br/>
 
----
+Python · SQL · NumPy · Pandas<br/>
+Data Cleaning · EDA<br/>
+Data Manipulation · Analysis
 
-## Certifications
+</td>
+<td width="50%" valign="top" align="center">
 
-**IMS Certification**  
-Pureskill IT Training Academy
+<sub><b>BUSINESS INTELLIGENCE</b></sub>
 
-- CCNA
-- MCSA 2019
-- RHCSA 8
+<br/><br/>
 
----
+<img height="44" src="https://img.shields.io/badge/POWER%20BI-071E26?style=for-the-badge&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+<img height="44" src="https://img.shields.io/badge/EXCEL-071E26?style=for-the-badge&logo=microsoftexcel&logoColor=3FA7A3" alt="Microsoft Excel"/>
 
-## Let's Connect
+<br/><br/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LinkedIn-Ujjval%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/Email-patelujjval404%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+Power BI · DAX · Power Query<br/>
+KPI Dashboards · Reporting<br/>
+Business Intelligence · Visualization
 
-<p align="center">
-  <i>Turning data into insights, and insights into impact.</i>
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%"/>
-</p>
+<sub><b>DATA VISUALIZATION</b></sub>
+
+<br/><br/>
+
+<img height="44" src="https://img.shields.io/badge/MATPLOTLIB-071E26?style=for-the-badge&logo=python&logoColor=3FA7A3" alt="Matplotlib"/>
+<img height="44" src="https://img.shields.io/badge/EDA-071E26?style=for-the-badge&logoColor=F2B880" alt="Exploratory Data Analysis"/>
+
+<br/><br/>
+
+Charts · Trends · Insights<br/>
+Exploratory Data Analysis<br/>
+Visual Storytelling
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<sub><b>DEVELOPMENT & TOOLS</b></sub>
+
+<br/><br/>
+
+<img height="44" src="https://skillicons.dev/icons?i=php,react,linux,git&theme=dark" alt="PHP, React, Linux, Git"/>
+
+<br/><br/>
+
+Git & GitHub · Red Hat Linux<br/>
+Basic Networking · MySQL<br/>
+PHP · React.js
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+<sub><b>ADDITIONAL TRAINING</b></sub>
+
+<img src="https://img.shields.io/badge/Ant%20Design-071E26?style=flat-square&logo=antdesign&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Ant Design"/>
+<img src="https://img.shields.io/badge/Material%20UI-071E26?style=flat-square&logo=mui&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Material UI"/>
+<img src="https://img.shields.io/badge/Redux%20Toolkit-071E26?style=flat-square&logo=redux&logoColor=F2B880&labelColor=071E26&color=137C8B" alt="Redux Toolkit"/>
+<img src="https://img.shields.io/badge/React%20Query-071E26?style=flat-square&logo=reactquery&logoColor=F2B880&labelColor=071E26&color=137C8B" alt="React Query"/>
+
+</div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:137C8B,50:3FA7A3,100:F2B880&height=75&section=header&text=CHAPTER%2003%20%C2%B7%20FEATURED%20PROJECTS&fontSize=22&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 03 — Featured Projects"/>
+
+<div align="center">
+
+### Projects & Explorations
+
+<sub>Practical analysis · Business questions · Data-driven insights</sub>
+
+<br/><br/>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<sub><b>PYTHON · DATA ANALYSIS</b></sub>
+
+### Service Ticket Data Analysis
+
+Analyzed service ticket and team datasets to explore service patterns, resolution performance, and customer satisfaction.
+
+- Cleaned and combined datasets
+- Created service-type summaries
+- Visualized monthly delay trends
+- Analyzed resolution time and customer satisfaction
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-071E26?style=flat-square&logo=python&logoColor=3FA7A3" alt="Python"/>
+<img src="https://img.shields.io/badge/Pandas-071E26?style=flat-square&logo=pandas&logoColor=F2B880" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-071E26?style=flat-square&logo=numpy&logoColor=3FA7A3" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>POWER BI · HR ANALYTICS</b></sub>
+
+### HR Analytics Dashboard
+
+Built an interactive dashboard to analyze employee data and explore workforce trends.
+
+- Created HR KPI measures
+- Analyzed hiring and attrition
+- Explored employee tenure
+- Presented workforce trends through visuals
+
+<br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+<img src="https://img.shields.io/badge/DAX-071E26?style=flat-square&logoColor=3FA7A3" alt="DAX"/>
+<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub><b>POWER BI · BANKING</b></sub>
+
+### Banking Analytics Dashboard
+
+Created interactive KPI visuals to summarize banking performance and track key metrics.
+
+- Analyzed deposits and transactions
+- Tracked targets and achievement
+- Developed KPI visuals using DAX
+- Summarized performance metrics
+
+<br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Power%20Query-071E26?style=flat-square&logoColor=3FA7A3" alt="Power Query"/>
+<img src="https://img.shields.io/badge/DAX-071E26?style=flat-square&logoColor=3FA7A3" alt="DAX"/>
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>SQL · EXCEL · POWER BI</b></sub>
+
+### Retail Sales Analysis
+
+Explored retail transactions to understand regional sales, product performance, and monthly trends.
+
+- Analyzed regional and product sales
+- Compared online and offline channels
+- Examined monthly sales trends
+- Designed business performance dashboard
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
+<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
+<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Explore all projects"/></a>
+
+</div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=75&section=header&text=CHAPTER%2004%20%C2%B7%20EXPERIENCE%20%26%20EDUCATION&fontSize=21&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
+
+<div align="center">
+
+### My Journey So Far
+
+<sub>Building technical foundations and growing toward data analytics</sub>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<sub><b>PROFESSIONAL EXPERIENCE</b></sub>
+
+### Web Developer Intern
+**ATinfotech · Surat, Gujarat**  
+*January 2024 – April 2024*
+
+- Contributed to the development of Hnews Surat, a news website.
+- Worked primarily on backend development using PHP and MySQL.
+
+<br/>
+
+### Technical Training & Project Experience
+**Toshal Infotech Pvt. Ltd.**  
+*September 2024 – March 2025*
+
+- Trained in Ant Design, Material UI, Redux Toolkit, and React Query.
+- Applied technologies in practical projects.
+- Developed a ticket-raising page using React.js.
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>EDUCATION</b></sub>
+
+### B.E. Computer Engineering
+**Bhagwan Mahavir College of Engineering and Technology**
+
+August 2019 – May 2024  
+**CGPA: 7.38**
+
+<br/>
+
+### Higher Secondary Certificate (HSC)
+**Bhulka Vihar School**
+
+April 2018 – June 2019
+
+<br/><br/>
+
+<sub><b>CERTIFICATION & TRAINING</b></sub>
+
+### IMS Certification
+**Pureskill IT Training Academy**
+
+December 2021 – March 2023
+
+Course content: CCNA · MCSA 2019 · RHCSA 8
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:F2B880&height=75&section=header&text=CHAPTER%2005%20%C2%B7%20GITHUB%20INSIGHTS&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 05 — GitHub Insights"/>
+
+<div align="center">
+
+### GitHub Statistics
+
+<sub>My coding journey and repository activity</sub>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=3FA7A3&icon_color=F2B880&text_color=F2E9D8&bg_color=071E26" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" height="165" alt="Top languages"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="75%" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=071E26&color=F2E9D8&line=3FA7A3&point=F2B880&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
+
+</div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F2B880,50:3FA7A3,100:0D3B45&height=75&section=header&text=CHAPTER%2006%20%C2%B7%20LET'S%20CONNECT&fontSize=22&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 06 — Let's Connect"/>
+
+<div align="center">
+
+### Let's Connect
+
+Interested in data, analytics, and meaningful projects?  
+Let's connect, exchange ideas, and keep learning.
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LINKEDIN-UJJVAL%20PATEL-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="LinkedIn Ujjval Patel"/></a>
+<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PATELUJJVAL404%40GMAIL.COM-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email Ujjval Patel"/></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=F2B880" alt="GitHub profile"/></a>
+
+<br/><br/>
+
+**Analyze thoughtfully. Visualize clearly. Keep growing.**
+
+<br/>
+
+Thanks for visiting my profile.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071E26,35:0D3B45,70:137C8B,100:3FA7A3&height=160&section=footer" alt="Decorative footer wave"/>
+
+<sub>DESIGNED IN MARKDOWN · POWERED BY CURIOSITY</sub>
+
+</div>
