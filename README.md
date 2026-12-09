@@ -14,8 +14,6 @@
 
 ## About Me
 
-<img align="right" width="250" src="https://github-readme-stats.vercel.app/api?username=ujjvalPatel-eng&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 - Computer Engineering Graduate
 - Aspiring Data Analyst
 - Surat, Gujarat, India
