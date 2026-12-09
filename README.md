@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F2E9D8?style=for-the-badge&logo=github&logoColor=071E26&labelColor=F2E9D8&color=F2E9D8" alt="Explore my work"/></a>
+<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F2E9D8?style=for-the-badge&logo=github&logoColor=071E26&labelColor=F2E9D8&color=F2E9D8" alt="Explore my work"/></a>
 <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Connect on LinkedIn"/></a>
 <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email me"/></a>
 
@@ -272,7 +272,7 @@ Explored retail transactions to understand regional sales, product performance, 
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Explore all projects"/></a>
+<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Explore all projects"/></a>
 
 </div>
 
