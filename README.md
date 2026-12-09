@@ -40,11 +40,11 @@
 
 Hey there,
 
-I'm **Ujjval Patel**, a Computer Engineering Graduate and aspiring Data Analyst with a growing expertise in data analytics and business intelligence.
+I'm **Ujjval Patel**, a Computer Engineering graduate and aspiring Data Analyst focused on transforming raw data into clear, actionable business insights.
 
-I enjoy working with data to uncover patterns, understand business performance, and turn raw information into meaningful insights. My analytical toolkit includes **Python, SQL, Microsoft Excel, Power BI, DAX, and Power Query**.
+I work with **SQL, Python, Microsoft Excel, Power BI, DAX, and Power Query** to clean, analyze, visualize data, and build interactive dashboards. Through hands-on projects, I explore sales performance, customer behavior, and operational trends to support data-driven decision-making.
 
-I am continuously learning, strengthening my analytical skills, and exploring ways to solve real-world business problems through data-driven thinking.
+I bring a foundation in technical development, analytical problem-solving, and a commitment to continuous learning. I’m eager to apply my skills to real-world business challenges and grow as a Data Analyst.
 
 </td>
 <td width="38%" valign="middle" align="center">
