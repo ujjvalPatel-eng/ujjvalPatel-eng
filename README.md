@@ -139,17 +139,17 @@ Visual Storytelling
 </td>
 <td width="50%" valign="top" align="center">
 
-<sub><b>DEVELOPMENT & TOOLS</b></sub>
+<sub><b>SUPPORTING TECHNICAL SKILLS</b></sub>
 
 <br/><br/>
 
-<img height="44" src="https://skillicons.dev/icons?i=php,react,linux,git&theme=dark" alt="PHP, React, Linux, Git"/>
+<img height="44" src="https://skillicons.dev/icons?i=linux,git,github,php,react&theme=dark" alt="Linux, Git, GitHub, PHP, React"/>
 
 <br/><br/>
 
 Git & GitHub · Red Hat Linux<br/>
 Basic Networking · MySQL<br/>
-PHP · React.js
+PHP · React.js (previous development experience)
 
 </td>
 </tr>
@@ -159,7 +159,7 @@ PHP · React.js
 
 <div align="center">
 
-<sub><b>ADDITIONAL TRAINING</b></sub>
+<sub><b>PREVIOUS WEB DEVELOPMENT TRAINING</b></sub>
 
 <img src="https://img.shields.io/badge/Ant%20Design-071E26?style=flat-square&logo=antdesign&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Ant Design"/>
 <img src="https://img.shields.io/badge/Material%20UI-071E26?style=flat-square&logo=mui&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Material UI"/>
