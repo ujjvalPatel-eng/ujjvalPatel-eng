@@ -186,25 +186,24 @@ PHP · React.js (previous development experience)
 <tr>
 <td width="50%" valign="top">
 
-<sub><b>PYTHON · DATA ANALYSIS</b></sub>
+<sub><b>SQL · EXCEL · POWER BI</b></sub>
 
-### Service Ticket Data Analysis
+### Retail Sales Analysis
 
-<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Service Ticket Data Analysis project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/regional-Sales-Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Retail Sales Analysis project"/></a>
 
-Analyzed service ticket and team datasets to explore service patterns, resolution performance, and customer satisfaction.
+Explored retail transactions to understand regional sales, product performance, and monthly trends.
 
-- Cleaned and combined datasets
-- Created service-type summaries
-- Visualized monthly delay trends
-- Analyzed resolution time and customer satisfaction
+- Analyzed regional and product sales
+- Compared online and offline channels
+- Examined monthly sales trends
+- Designed business performance dashboard
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-071E26?style=flat-square&logo=python&logoColor=3FA7A3" alt="Python"/>
-<img src="https://img.shields.io/badge/Pandas-071E26?style=flat-square&logo=pandas&logoColor=F2B880" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-071E26?style=flat-square&logo=numpy&logoColor=3FA7A3" alt="NumPy"/>
 <img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
+<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
+<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
 
 </td>
 <td width="50%" valign="top">
@@ -233,6 +232,29 @@ Built an interactive dashboard to analyze employee data and explore workforce tr
 <tr>
 <td width="50%" valign="top">
 
+<sub><b>PYTHON · DATA ANALYSIS</b></sub>
+
+### Service Ticket Data Analysis
+
+<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Service Ticket Data Analysis project"/></a>
+
+Analyzed service ticket and team datasets to explore service patterns, resolution performance, and customer satisfaction.
+
+- Cleaned and combined datasets
+- Created service-type summaries
+- Visualized monthly delay trends
+- Analyzed resolution time and customer satisfaction
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-071E26?style=flat-square&logo=python&logoColor=3FA7A3" alt="Python"/>
+<img src="https://img.shields.io/badge/Pandas-071E26?style=flat-square&logo=pandas&logoColor=F2B880" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-071E26?style=flat-square&logo=numpy&logoColor=3FA7A3" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
+
+</td>
+<td width="50%" valign="top">
+
 <sub><b>POWER BI · BANKING</b></sub>
 
 ### Banking Analytics Dashboard
@@ -251,28 +273,6 @@ Created interactive KPI visuals to summarize banking performance and track key m
 <img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Power%20Query-071E26?style=flat-square&logoColor=3FA7A3" alt="Power Query"/>
 <img src="https://img.shields.io/badge/DAX-071E26?style=flat-square&logoColor=3FA7A3" alt="DAX"/>
-
-</td>
-<td width="50%" valign="top">
-
-<sub><b>SQL · EXCEL · POWER BI</b></sub>
-
-### Retail Sales Analysis
-
-<a href="https://github.com/ujjvalPatel-eng/regional-Sales-Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Retail Sales Analysis project"/></a>
-
-Explored retail transactions to understand regional sales, product performance, and monthly trends.
-
-- Analyzed regional and product sales
-- Compared online and offline channels
-- Examined monthly sales trends
-- Designed business performance dashboard
-
-<br/>
-
-<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
-<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
 
 </td>
 </tr>
