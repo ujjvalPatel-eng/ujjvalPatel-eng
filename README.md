@@ -208,18 +208,18 @@ Explored retail transactions to understand regional sales, product performance, 
 </td>
 <td width="50%" valign="top">
 
-<sub><b>POWER BI · HR ANALYTICS</b></sub>
+<sub><b>POWER BI · DATA ANALYTICS</b></sub>
 
-### HR Analytics Dashboard
+### Power BI Data Analytics Project
 
 <a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View HR Analytics Dashboard project"/></a>
 
-Built an interactive dashboard to analyze employee data and explore workforce trends.
+Developed a Power BI report demonstrating data preparation, data modeling, DAX calculations, and interactive visualization.
 
-- Created HR KPI measures
-- Analyzed hiring and attrition
-- Explored employee tenure
-- Presented workforce trends through visuals
+- Prepared and transformed data using Power Query
+- Established data model relationships
+- Created analytical measures and calculated columns
+- Presented KPIs and trends in an interactive report
 
 <br/>
 
@@ -232,18 +232,18 @@ Built an interactive dashboard to analyze employee data and explore workforce tr
 <tr>
 <td width="50%" valign="top">
 
-<sub><b>PYTHON · DATA ANALYSIS</b></sub>
+<sub><b>EXCEL · PYTHON · SQL</b></sub>
 
-### Service Ticket Data Analysis
+### Delivery Delay Analysis
 
 <a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Service Ticket Data Analysis project"/></a>
 
-Analyzed service ticket and team datasets to explore service patterns, resolution performance, and customer satisfaction.
+Analyzed delivery records and route lookup data to explore delivery performance and delay patterns.
 
-- Cleaned and combined datasets
-- Created service-type summaries
-- Visualized monthly delay trends
-- Analyzed resolution time and customer satisfaction
+- Prepared delivery and route datasets for analysis
+- Examined promised versus actual delivery days
+- Explored delay patterns by route and service type
+- Used Python and SQL to analyze delivery performance
 
 <br/>
 
@@ -255,24 +255,24 @@ Analyzed service ticket and team datasets to explore service patterns, resolutio
 </td>
 <td width="50%" valign="top">
 
-<sub><b>POWER BI · BANKING</b></sub>
+<sub><b>EXCEL · DATA ANALYSIS</b></sub>
 
-### Banking Analytics Dashboard
+### Excel Data Intelligence Dashboard
 
 <a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Banking Analytics Dashboard project"/></a>
 
-Created interactive KPI visuals to summarize banking performance and track key metrics.
+Built an Excel dashboard to analyze customer transactions and summarize sales and customer insights.
 
-- Analyzed deposits and transactions
-- Tracked targets and achievement
-- Developed KPI visuals using DAX
-- Summarized performance metrics
+- Analyzed customer and transaction data
+- Explored revenue by region and customer segment
+- Applied statistical and What-If analysis
+- Created visualizations and an interactive dashboard
 
 <br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Power%20Query-071E26?style=flat-square&logoColor=3FA7A3" alt="Power Query"/>
-<img src="https://img.shields.io/badge/DAX-071E26?style=flat-square&logoColor=3FA7A3" alt="DAX"/>
+<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
+<img src="https://img.shields.io/badge/Statistics-071E26?style=flat-square&logoColor=F2B880" alt="Statistics"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-071E26?style=flat-square&logoColor=3FA7A3" alt="Data Visualization"/>
 
 </td>
 </tr>
