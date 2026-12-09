@@ -357,15 +357,15 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 <br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=3FA7A3&icon_color=F2B880&text_color=F2E9D8&bg_color=071E26" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjvalPatel-eng&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" height="165" alt="Top languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="75%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=ujjvalPatel-eng&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="75%" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=071E26&color=F2E9D8&line=3FA7A3&point=F2B880&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjvalPatel-eng&bg_color=071E26&color=F2E9D8&line=3FA7A3&point=F2B880&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
@@ -384,7 +384,7 @@ Let's connect, exchange ideas, and keep learning.
 
 <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LINKEDIN-UJJVAL%20PATEL-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="LinkedIn Ujjval Patel"/></a>
 <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PATELUJJVAL404%40GMAIL.COM-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email Ujjval Patel"/></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=F2B880" alt="GitHub profile"/></a>
+<a href="https://github.com/ujjvalPatel-eng"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=F2B880" alt="GitHub profile"/></a>
 
 <br/><br/>
 
