@@ -253,6 +253,8 @@ Created interactive KPI visuals to summarize banking performance and track key m
 
 ### Retail Sales Analysis
 
+<a href="https://github.com/ujjvalPatel-eng/regional-Sales-Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Retail Sales Analysis project"/></a>
+
 Explored retail transactions to understand regional sales, product performance, and monthly trends.
 
 - Analyzed regional and product sales
