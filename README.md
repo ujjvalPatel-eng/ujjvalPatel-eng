@@ -94,7 +94,7 @@ Analytics · BI · Visualization
 
 <br/><br/>
 
-<img height="44" src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=dark" alt="Python, MySQL, Git, GitHub"/>
+<img height="44" src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python, MySQL, Git, GitHub"/>
 
 <br/><br/>
 
@@ -148,7 +148,7 @@ Visual Storytelling
 <br/><br/>
 
 Git & GitHub · Red Hat Linux<br/>
-Basic Networking · MySQL<br/>
+Basic Networking<br/>
 PHP · React.js (previous development experience)
 
 </td>
