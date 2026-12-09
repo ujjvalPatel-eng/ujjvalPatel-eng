@@ -190,6 +190,8 @@ PHP · React.js (previous development experience)
 
 ### Service Ticket Data Analysis
 
+<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Service Ticket Data Analysis project"/></a>
+
 Analyzed service ticket and team datasets to explore service patterns, resolution performance, and customer satisfaction.
 
 - Cleaned and combined datasets
@@ -210,6 +212,8 @@ Analyzed service ticket and team datasets to explore service patterns, resolutio
 <sub><b>POWER BI · HR ANALYTICS</b></sub>
 
 ### HR Analytics Dashboard
+
+<a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View HR Analytics Dashboard project"/></a>
 
 Built an interactive dashboard to analyze employee data and explore workforce trends.
 
@@ -232,6 +236,8 @@ Built an interactive dashboard to analyze employee data and explore workforce tr
 <sub><b>POWER BI · BANKING</b></sub>
 
 ### Banking Analytics Dashboard
+
+<a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Banking Analytics Dashboard project"/></a>
 
 Created interactive KPI visuals to summarize banking performance and track key metrics.
 
