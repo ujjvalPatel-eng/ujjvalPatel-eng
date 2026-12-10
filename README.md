@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,28:282044,55:6C4AB6,78:A78BFA,100:F4A261&height=290&section=header&text=UJJVAL%20PATEL&fontSize=58&fontColor:F6F1FF&fontAlignY=38&desc=DATA%20ANALYTICS%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=14&descAlignY=58&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,28:282044,55:6C4AB6,78:A78BFA,100:F4A261&height=290&section=header&text=UJJVAL%20PATEL&fontSize=60&fontColor=A78BFA&fontAlignY=36&desc=ASPIRING%20DATA%20ANALYST%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=15&descColor=F4A261&descAlignY=59&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=500&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
 
