@@ -2,29 +2,29 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071E26,28:0D3B45,55:137C8B,78:3FA7A3,100:F2B880&height=290&section=header&text=UJJVAL%20PATEL&fontSize=58&fontColor:F2E9D8&fontAlignY=38&desc=DATA%20ANALYTICS%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=14&descAlignY=58&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=22&duration=2800&pause=900&color=3FA7A3&center=true&vCenter=true&width=700&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=2800&pause=900&color=3FA7A3&center=true&vCenter=true&width=500&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/ASPIRING%20DATA%20ANALYST-071E26?style=flat-square&labelColor=071E26&color=137C8B" alt="Aspiring Data Analyst"/>
 <img src="https://img.shields.io/badge/COMPUTER%20ENGINEERING%20GRADUATE-071E26?style=flat-square&labelColor=071E26&color=3FA7A3" alt="Computer Engineering Graduate"/>
 <img src="https://img.shields.io/badge/SURAT%20%·%20GUJARAT-071E26?style=flat-square&labelColor=071E26&color=F2B880" alt="Surat Gujarat"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F2E9D8?style=for-the-badge&logo=github&logoColor=071E26&labelColor=F2E9D8&color=F2E9D8" alt="Explore my work"/></a>
 <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Connect on LinkedIn"/></a>
 <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email me"/></a>
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Animated visual"/>
+<img width="500" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Animated visual"/>
 
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071E26,50:0D3B45,100:137C8B&height=75&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT%20ME&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 01 — About Me"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071E26,50:0D3B45,100:137C8B&height=64&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT%20ME&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 01 — About Me"/>
 
 <div align="center">
 
@@ -51,20 +51,20 @@ I bring a foundation in technical development, analytical problem-solving, and a
 
 <img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="230" alt="Person working on a laptop"/>
 
-<br/><br/>
+<br/>
 
 <sub><b>ROLE</b></sub><br/>
 Aspiring Data Analyst
 
-<br/><br/>
+<br/>
 <sub><b>LOCATION</b></sub><br/>
 Surat, Gujarat, India
 
-<br/><br/>
+<br/>
 <sub><b>EDUCATION</b></sub><br/>
 B.E. Computer Engineering
 
-<br/><br/>
+<br/>
 <sub><b>FOCUS</b></sub><br/>
 Analytics · BI · Visualization
 
@@ -74,7 +74,7 @@ Analytics · BI · Visualization
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:3FA7A3&height=75&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 02 — Tech Universe"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:3FA7A3&height=64&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 02 — Tech Universe"/>
 
 <div align="center">
 
@@ -82,7 +82,7 @@ Analytics · BI · Visualization
 
 <sub>Tools are the medium · Analytical thinking is the superpower</sub>
 
-<br/><br/>
+<br/>
 
 </div>
 
@@ -92,11 +92,11 @@ Analytics · BI · Visualization
 
 <sub><b>PROGRAMMING & DATA</b></sub>
 
-<br/><br/>
+<br/>
 
-<img height="44" src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python, MySQL, Git, GitHub"/>
+<img height="36" src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python, MySQL, Git, GitHub"/>
 
-<br/><br/>
+<br/>
 
 Python · SQL · NumPy · Pandas<br/>
 Data Cleaning · EDA<br/>
@@ -107,12 +107,12 @@ Data Manipulation · Analysis
 
 <sub><b>BUSINESS INTELLIGENCE</b></sub>
 
-<br/><br/>
+<br/>
 
-<img height="44" src="https://img.shields.io/badge/POWER%20BI-071E26?style=for-the-badge&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
-<img height="44" src="https://img.shields.io/badge/EXCEL-071E26?style=for-the-badge&logo=microsoftexcel&logoColor=3FA7A3" alt="Microsoft Excel"/>
+<img height="36" src="https://img.shields.io/badge/POWER%20BI-071E26?style=for-the-badge&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+<img height="36" src="https://img.shields.io/badge/EXCEL-071E26?style=for-the-badge&logo=microsoftexcel&logoColor=3FA7A3" alt="Microsoft Excel"/>
 
-<br/><br/>
+<br/>
 
 Power BI · DAX · Power Query<br/>
 KPI Dashboards · Reporting<br/>
@@ -125,12 +125,12 @@ Business Intelligence · Visualization
 
 <sub><b>DATA VISUALIZATION</b></sub>
 
-<br/><br/>
+<br/>
 
-<img height="44" src="https://img.shields.io/badge/MATPLOTLIB-071E26?style=for-the-badge&logo=python&logoColor=3FA7A3" alt="Matplotlib"/>
-<img height="44" src="https://img.shields.io/badge/EDA-071E26?style=for-the-badge&logoColor=F2B880" alt="Exploratory Data Analysis"/>
+<img height="36" src="https://img.shields.io/badge/MATPLOTLIB-071E26?style=for-the-badge&logo=python&logoColor=3FA7A3" alt="Matplotlib"/>
+<img height="36" src="https://img.shields.io/badge/EDA-071E26?style=for-the-badge&logoColor=F2B880" alt="Exploratory Data Analysis"/>
 
-<br/><br/>
+<br/>
 
 Charts · Trends · Insights<br/>
 Exploratory Data Analysis<br/>
@@ -141,11 +141,11 @@ Visual Storytelling
 
 <sub><b>SUPPORTING TECHNICAL SKILLS</b></sub>
 
-<br/><br/>
+<br/>
 
-<img height="44" src="https://skillicons.dev/icons?i=linux,git,github,php,react&theme=dark" alt="Linux, Git, GitHub, PHP, React"/>
+<img height="36" src="https://skillicons.dev/icons?i=linux,git,github,php,react&theme=dark" alt="Linux, Git, GitHub, PHP, React"/>
 
-<br/><br/>
+<br/>
 
 Git & GitHub · Red Hat Linux<br/>
 Basic Networking<br/>
@@ -170,7 +170,7 @@ PHP · React.js (previous development experience)
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:137C8B,50:3FA7A3,100:F2B880&height=75&section=header&text=CHAPTER%2003%20%C2%B7%20FEATURED%20PROJECTS&fontSize=22&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 03 — Featured Projects"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:137C8B,50:3FA7A3,100:F2B880&height=64&section=header&text=CHAPTER%2003%20%C2%B7%20FEATURED%20PROJECTS&fontSize=20&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 03 — Featured Projects"/>
 
 <div align="center">
 
@@ -178,7 +178,7 @@ PHP · React.js (previous development experience)
 
 <sub>Practical analysis · Business questions · Data-driven insights</sub>
 
-<br/><br/>
+<br/>
 
 </div>
 
@@ -286,7 +286,7 @@ Built an Excel dashboard to analyze customer transactions and summarize sales an
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=75&section=header&text=CHAPTER%2004%20%C2%B7%20EXPERIENCE%20%26%20EDUCATION&fontSize=21&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=64&section=header&text=CHAPTER%2004%20%C2%B7%20EXPERIENCE%20%26%20EDUCATION&fontSize=19&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
 
 <div align="center">
 
@@ -337,7 +337,7 @@ August 2019 – May 2024
 
 April 2018 – June 2019
 
-<br/><br/>
+<br/>
 
 <sub><b>CERTIFICATIONS & TRAINING</b></sub>
 
@@ -354,7 +354,7 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:F2B880&height=75&section=header&text=CHAPTER%2005%20%C2%B7%20GITHUB%20INSIGHTS&fontSize=22&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 05 — GitHub Insights"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:F2B880&height=64&section=header&text=CHAPTER%2005%20%C2%B7%20GITHUB%20INSIGHTS&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 05 — GitHub Insights"/>
 
 <div align="center">
 
@@ -362,16 +362,16 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <sub>My coding journey and repository activity</sub>
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ujjvalPatel-eng&show_icons=true&theme=transparent&hide_border=true&title_color=3FA7A3&icon_color=F2B880&text_color=F2E9D8&bg_color=071E26" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjvalPatel-eng&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ujjvalPatel-eng&show_icons=true&theme=transparent&hide_border=true&title_color=3FA7A3&icon_color=F2B880&text_color=F2E9D8&bg_color=071E26" width="49%" height="180" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjvalPatel-eng&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" width="49%" height="180" alt="Top languages"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://streak-stats.demolab.com/?user=ujjvalPatel-eng&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="75%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=ujjvalPatel-eng&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="80%" alt="GitHub contribution streak"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjvalPatel-eng&bg_color=071E26&color=F2E9D8&line=3FA7A3&point=F2B880&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
@@ -379,7 +379,7 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F2B880,50:3FA7A3,100:0D3B45&height=75&section=header&text=CHAPTER%2006%20%C2%B7%20LET'S%20CONNECT&fontSize=22&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 06 — Let's Connect"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F2B880,50:3FA7A3,100:0D3B45&height=64&section=header&text=CHAPTER%2006%20%C2%B7%20LET'S%20CONNECT&fontSize=20&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 06 — Let's Connect"/>
 
 <div align="center">
 
@@ -388,13 +388,13 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 Interested in data, analytics, and meaningful projects?  
 Let's connect, exchange ideas, and keep learning.
 
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LINKEDIN-UJJVAL%20PATEL-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="LinkedIn Ujjval Patel"/></a>
 <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PATELUJJVAL404%40GMAIL.COM-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email Ujjval Patel"/></a>
 <a href="https://github.com/ujjvalPatel-eng"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=F2B880" alt="GitHub profile"/></a>
 
-<br/><br/>
+<br/>
 
 **Analyze thoughtfully. Visualize clearly. Keep growing.**
 
