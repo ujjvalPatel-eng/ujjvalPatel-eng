@@ -399,6 +399,4 @@ Thanks for visiting my profile.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,35:282044,70:6C4AB6,100:A78BFA&height=160&section=footer" alt="Decorative footer wave"/>
 
-<sub>DESIGNED IN MARKDOWN · POWERED BY CURIOSITY</sub>
-
 </div>
