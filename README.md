@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/ASPIRING%20DATA%20ANALYST-071E26?style=flat-square&labelColor=071E26&color=137C8B" alt="Aspiring Data Analyst"/>
 <img src="https://img.shields.io/badge/COMPUTER%20ENGINEERING%20GRADUATE-071E26?style=flat-square&labelColor=071E26&color=3FA7A3" alt="Computer Engineering Graduate"/>
-<img src="https://img.shields.io/badge/SURAT%20%·%20GUJARAT-071E26?style=flat-square&labelColor=071E26&color=F2B880" alt="Surat Gujarat"/>
+<img src="https://img.shields.io/badge/SURAT%20,%20GUJARAT-071E26?style=flat-square&labelColor=071E26&color=F2B880" alt="Surat Gujarat"/>
 
 <br/>
 
