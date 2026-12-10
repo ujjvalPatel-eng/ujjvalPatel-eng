@@ -86,9 +86,9 @@ Analytics · BI · Visualization
 
 </div>
 
-<table width="100%" cellpadding="12" cellspacing="0">
+<table width="100%" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:collapse;">
 <tr>
-<td width="50%" valign="top" align="center" style="width:50%; padding:12px;">
+<td width="50%" valign="top" align="center" style="width:50%; padding:12px; box-sizing:border-box;">
 
 <sub><b>PROGRAMMING & DATA</b></sub>
 
@@ -103,7 +103,7 @@ Data Cleaning · EDA<br/>
 Data Manipulation · Analysis
 
 </td>
-<td width="50%" valign="top" align="center" style="width:50%; padding:12px;">
+<td width="50%" valign="top" align="center" style="width:50%; padding:12px; box-sizing:border-box;">
 
 <sub><b>BUSINESS INTELLIGENCE</b></sub>
 
@@ -121,7 +121,7 @@ Business Intelligence · Visualization
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center" style="width:50%; padding:12px;">
+<td width="50%" valign="top" align="center" style="width:50%; padding:12px; box-sizing:border-box;">
 
 <sub><b>DATA VISUALIZATION</b></sub>
 
@@ -137,7 +137,7 @@ Exploratory Data Analysis<br/>
 Visual Storytelling
 
 </td>
-<td width="50%" valign="top" align="center" style="width:50%; padding:12px;">
+<td width="50%" valign="top" align="center" style="width:50%; padding:12px; box-sizing:border-box;">
 
 <sub><b>SUPPORTING TECHNICAL SKILLS</b></sub>
 
