@@ -85,7 +85,7 @@ Analytics · BI · Visualization
 <br/>
 
 </div>
-
+<div align="center">
 <table width="100%" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:collapse;">
 <tr>
 <td width="50%" valign="top" align="center" style="width:50%; padding:12px; box-sizing:border-box;">
@@ -154,6 +154,7 @@ PHP · React.js (previous development experience)
 </td>
 </tr>
 </table>
+</div>
 
 <br/>
 
