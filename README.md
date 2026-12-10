@@ -286,7 +286,7 @@ Built an Excel dashboard to analyze customer transactions and summarize sales an
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=64&section=header&text=CHAPTER%2004%20%C2%B7%20EXPERIENCE%20%26%20EDUCATION&fontSize=19&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=64&section=header&text=CHAPTER%2004%20%C2%B7%20MY%20JOURNEY&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
 
 <div align="center">
 
