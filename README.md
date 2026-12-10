@@ -86,7 +86,7 @@ Analytics · BI · Visualization
 
 </div>
 
-<table width="100%" cellpadding="12" cellspacing="0" style="width:100%; table-layout:fixed;">
+<table width="100%" cellpadding="12" cellspacing="0">
 <tr>
 <td width="50%" valign="top" align="center" style="width:50%; padding:12px;">
 
