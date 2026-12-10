@@ -1,27 +1,27 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071E26,28:0D3B45,55:137C8B,78:3FA7A3,100:F2B880&height=290&section=header&text=UJJVAL%20PATEL&fontSize=58&fontColor:F2E9D8&fontAlignY=38&desc=DATA%20ANALYTICS%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=14&descAlignY=58&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,28:282044,55:6C4AB6,78:A78BFA,100:F4A261&height=290&section=header&text=UJJVAL%20PATEL&fontSize=58&fontColor:F6F1FF&fontAlignY=38&desc=DATA%20ANALYTICS%20%C2%B7%20BUSINESS%20INTELLIGENCE%20%C2%B7%20DATA%20VISUALIZATION&descSize=14&descAlignY=58&animation=fadeIn" alt="Ujjval Patel — Data Analytics, Business Intelligence, and Data Visualization"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=2800&pause=900&color=3FA7A3&center=true&vCenter=true&width=500&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/ASPIRING%20DATA%20ANALYST-071E26?style=flat-square&labelColor=071E26&color=137C8B" alt="Aspiring Data Analyst"/>
-<img src="https://img.shields.io/badge/COMPUTER%20ENGINEERING%20GRADUATE-071E26?style=flat-square&labelColor=071E26&color=3FA7A3" alt="Computer Engineering Graduate"/>
-<img src="https://img.shields.io/badge/SURAT%20,%20GUJARAT-071E26?style=flat-square&labelColor=071E26&color=F2B880" alt="Surat Gujarat"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=500&lines=Turning+Data+Into+Insights;Aspiring+Data+Analyst;Learning+%C2%B7+Analyzing+%C2%B7+Building" alt="Turning data into insights, aspiring data analyst, learning analyzing building"/>
 
 <br/>
 
-<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F2E9D8?style=for-the-badge&logo=github&logoColor=071E26&labelColor=F2E9D8&color=F2E9D8" alt="Explore my work"/></a>
-<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Connect on LinkedIn"/></a>
-<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email me"/></a>
+<img src="https://img.shields.io/badge/ASPIRING%20DATA%20ANALYST-17132B?style=flat-square&labelColor=17132B&color=6C4AB6" alt="Aspiring Data Analyst"/>
+<img src="https://img.shields.io/badge/COMPUTER%20ENGINEERING%20GRADUATE-17132B?style=flat-square&labelColor=17132B&color=A78BFA" alt="Computer Engineering Graduate"/>
+<img src="https://img.shields.io/badge/SURAT%20,%20GUJARAT-17132B?style=flat-square&labelColor=17132B&color=F4A261" alt="Surat Gujarat"/>
+
+<br/>
+
+<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-F6F1FF?style=for-the-badge&logo=github&logoColor=17132B&labelColor=F6F1FF&color=F6F1FF" alt="Explore my work"/></a>
+<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-17132B?style=for-the-badge&logo=linkedin&logoColor=F6F1FF&labelColor=17132B&color=6C4AB6" alt="Connect on LinkedIn"/></a>
+<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-17132B?style=for-the-badge&logo=gmail&logoColor=F6F1FF&labelColor=17132B&color=A78BFA" alt="Email me"/></a>
 
 <br/>
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071E26,50:0D3B45,100:137C8B&height=64&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT%20ME&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 01 — About Me"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:17132B,50:282044,100:6C4AB6&height=64&section=header&text=CHAPTER%2001%20%C2%B7%20ABOUT%20ME&fontSize=20&fontColor=F6F1FF&fontAlignY=50&animation=fadeIn" alt="Chapter 01 — About Me"/>
 
 <div align="center">
 
@@ -71,7 +71,7 @@ Analytics · BI · Visualization
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:3FA7A3&height=64&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 02 — Tech Universe"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:282044,50:6C4AB6,100:A78BFA&height=64&section=header&text=CHAPTER%2002%20%C2%B7%20TECH%20UNIVERSE&fontSize=20&fontColor=F6F1FF&fontAlignY=50&animation=fadeIn" alt="Chapter 02 — Tech Universe"/>
 
 <div align="center">
 
@@ -106,8 +106,8 @@ Data Manipulation · Analysis
 
 <br/>
 
-<img height="36" src="https://img.shields.io/badge/POWER%20BI-071E26?style=for-the-badge&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
-<img height="36" src="https://img.shields.io/badge/EXCEL-071E26?style=for-the-badge&logo=microsoftexcel&logoColor=3FA7A3" alt="Microsoft Excel"/>
+<img height="36" src="https://img.shields.io/badge/POWER%20BI-17132B?style=for-the-badge&logo=powerbi&logoColor=F4A261" alt="Power BI"/>
+<img height="36" src="https://img.shields.io/badge/EXCEL-17132B?style=for-the-badge&logo=microsoftexcel&logoColor=A78BFA" alt="Microsoft Excel"/>
 
 <br/>
 
@@ -124,8 +124,8 @@ Business Intelligence · Visualization
 
 <br/>
 
-<img height="36" src="https://img.shields.io/badge/MATPLOTLIB-071E26?style=for-the-badge&logo=python&logoColor=3FA7A3" alt="Matplotlib"/>
-<img height="36" src="https://img.shields.io/badge/EDA-071E26?style=for-the-badge&logoColor=F2B880" alt="Exploratory Data Analysis"/>
+<img height="36" src="https://img.shields.io/badge/MATPLOTLIB-17132B?style=for-the-badge&logo=python&logoColor=A78BFA" alt="Matplotlib"/>
+<img height="36" src="https://img.shields.io/badge/EDA-17132B?style=for-the-badge&logoColor=F4A261" alt="Exploratory Data Analysis"/>
 
 <br/>
 
@@ -159,16 +159,16 @@ PHP · React.js (previous development experience)
 
 <sub><b>PREVIOUS WEB DEVELOPMENT TRAINING</b></sub>
 
-<img src="https://img.shields.io/badge/Ant%20Design-071E26?style=flat-square&logo=antdesign&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Ant Design"/>
-<img src="https://img.shields.io/badge/Material%20UI-071E26?style=flat-square&logo=mui&logoColor=3FA7A3&labelColor=071E26&color=137C8B" alt="Material UI"/>
-<img src="https://img.shields.io/badge/Redux%20Toolkit-071E26?style=flat-square&logo=redux&logoColor=F2B880&labelColor=071E26&color=137C8B" alt="Redux Toolkit"/>
-<img src="https://img.shields.io/badge/React%20Query-071E26?style=flat-square&logo=reactquery&logoColor=F2B880&labelColor=071E26&color=137C8B" alt="React Query"/>
+<img src="https://img.shields.io/badge/Ant%20Design-17132B?style=flat-square&logo=antdesign&logoColor=A78BFA&labelColor=17132B&color=6C4AB6" alt="Ant Design"/>
+<img src="https://img.shields.io/badge/Material%20UI-17132B?style=flat-square&logo=mui&logoColor=A78BFA&labelColor=17132B&color=6C4AB6" alt="Material UI"/>
+<img src="https://img.shields.io/badge/Redux%20Toolkit-17132B?style=flat-square&logo=redux&logoColor=F4A261&labelColor=17132B&color=6C4AB6" alt="Redux Toolkit"/>
+<img src="https://img.shields.io/badge/React%20Query-17132B?style=flat-square&logo=reactquery&logoColor=F4A261&labelColor=17132B&color=6C4AB6" alt="React Query"/>
 
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:137C8B,50:3FA7A3,100:F2B880&height=64&section=header&text=CHAPTER%2003%20%C2%B7%20FEATURED%20PROJECTS&fontSize=20&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 03 — Featured Projects"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:6C4AB6,50:A78BFA,100:F4A261&height=64&section=header&text=CHAPTER%2003%20%C2%B7%20FEATURED%20PROJECTS&fontSize=20&fontColor=17132B&fontAlignY=50&animation=fadeIn" alt="Chapter 03 — Featured Projects"/>
 
 <div align="center">
 
@@ -188,7 +188,7 @@ PHP · React.js (previous development experience)
 
 ### Retail Sales Analysis
 
-<a href="https://github.com/ujjvalPatel-eng/regional-Sales-Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Retail Sales Analysis project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/regional-Sales-Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-17132B?style=flat-square&logo=github&logoColor=F6F1FF&color=6C4AB6" alt="View Retail Sales Analysis project"/></a>
 
 Explored retail transactions to understand regional sales, product performance, and monthly trends.
 
@@ -199,9 +199,9 @@ Explored retail transactions to understand regional sales, product performance, 
 
 <br/>
 
-<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
-<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
+<img src="https://img.shields.io/badge/SQL-17132B?style=flat-square&logo=mysql&logoColor=F4A261" alt="SQL"/>
+<img src="https://img.shields.io/badge/Excel-17132B?style=flat-square&logo=microsoftexcel&logoColor=A78BFA" alt="Excel"/>
+<img src="https://img.shields.io/badge/Power%20BI-17132B?style=flat-square&logo=powerbi&logoColor=F4A261" alt="Power BI"/>
 
 </td>
 <td width="50%" valign="top">
@@ -210,7 +210,7 @@ Explored retail transactions to understand regional sales, product performance, 
 
 ### Power BI Data Analytics Project
 
-<a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Power BI Data Analytics project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/PowerBI_Final"><img src="https://img.shields.io/badge/VIEW%20PROJECT-17132B?style=flat-square&logo=github&logoColor=F6F1FF&color=6C4AB6" alt="View Power BI Data Analytics project"/></a>
 
 Developed a Power BI report demonstrating data preparation, data modeling, DAX calculations, and interactive visualization.
 
@@ -221,9 +221,9 @@ Developed a Power BI report demonstrating data preparation, data modeling, DAX c
 
 <br/>
 
-<img src="https://img.shields.io/badge/Power%20BI-071E26?style=flat-square&logo=powerbi&logoColor=F2B880" alt="Power BI"/>
-<img src="https://img.shields.io/badge/DAX-071E26?style=flat-square&logoColor=3FA7A3" alt="DAX"/>
-<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
+<img src="https://img.shields.io/badge/Power%20BI-17132B?style=flat-square&logo=powerbi&logoColor=F4A261" alt="Power BI"/>
+<img src="https://img.shields.io/badge/DAX-17132B?style=flat-square&logoColor=A78BFA" alt="DAX"/>
+<img src="https://img.shields.io/badge/Excel-17132B?style=flat-square&logo=microsoftexcel&logoColor=A78BFA" alt="Excel"/>
 
 </td>
 </tr>
@@ -234,7 +234,7 @@ Developed a Power BI report demonstrating data preparation, data modeling, DAX c
 
 ### Delivery Delay Analysis
 
-<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Delivery Delay Analysis project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/mock_test_3"><img src="https://img.shields.io/badge/VIEW%20PROJECT-17132B?style=flat-square&logo=github&logoColor=F6F1FF&color=6C4AB6" alt="View Delivery Delay Analysis project"/></a>
 
 Analyzed delivery records and route lookup data to explore delivery performance and delay patterns.
 
@@ -245,10 +245,10 @@ Analyzed delivery records and route lookup data to explore delivery performance 
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-071E26?style=flat-square&logo=python&logoColor=3FA7A3" alt="Python"/>
-<img src="https://img.shields.io/badge/Pandas-071E26?style=flat-square&logo=pandas&logoColor=F2B880" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-071E26?style=flat-square&logo=numpy&logoColor=3FA7A3" alt="NumPy"/>
-<img src="https://img.shields.io/badge/SQL-071E26?style=flat-square&logo=mysql&logoColor=F2B880" alt="SQL"/>
+<img src="https://img.shields.io/badge/Python-17132B?style=flat-square&logo=python&logoColor=A78BFA" alt="Python"/>
+<img src="https://img.shields.io/badge/Pandas-17132B?style=flat-square&logo=pandas&logoColor=F4A261" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-17132B?style=flat-square&logo=numpy&logoColor=A78BFA" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SQL-17132B?style=flat-square&logo=mysql&logoColor=F4A261" alt="SQL"/>
 
 </td>
 <td width="50%" valign="top">
@@ -257,7 +257,7 @@ Analyzed delivery records and route lookup data to explore delivery performance 
 
 ### Excel Data Intelligence Dashboard
 
-<a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-071E26?style=flat-square&logo=github&logoColor=F2E9D8&color=137C8B" alt="View Excel Data Intelligence Dashboard project"/></a>
+<a href="https://github.com/ujjvalPatel-eng/excel_final_project"><img src="https://img.shields.io/badge/VIEW%20PROJECT-17132B?style=flat-square&logo=github&logoColor=F6F1FF&color=6C4AB6" alt="View Excel Data Intelligence Dashboard project"/></a>
 
 Built an Excel dashboard to analyze customer transactions and summarize sales and customer insights.
 
@@ -268,9 +268,9 @@ Built an Excel dashboard to analyze customer transactions and summarize sales an
 
 <br/>
 
-<img src="https://img.shields.io/badge/Excel-071E26?style=flat-square&logo=microsoftexcel&logoColor=3FA7A3" alt="Excel"/>
-<img src="https://img.shields.io/badge/Statistics-071E26?style=flat-square&logoColor=F2B880" alt="Statistics"/>
-<img src="https://img.shields.io/badge/Data%20Visualization-071E26?style=flat-square&logoColor=3FA7A3" alt="Data Visualization"/>
+<img src="https://img.shields.io/badge/Excel-17132B?style=flat-square&logo=microsoftexcel&logoColor=A78BFA" alt="Excel"/>
+<img src="https://img.shields.io/badge/Statistics-17132B?style=flat-square&logoColor=F4A261" alt="Statistics"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-17132B?style=flat-square&logoColor=A78BFA" alt="Data Visualization"/>
 
 </td>
 </tr>
@@ -278,13 +278,13 @@ Built an Excel dashboard to analyze customer transactions and summarize sales an
 
 <div align="center">
 
-<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="Explore all projects"/></a>
+<a href="https://github.com/ujjvalPatel-eng?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-17132B?style=for-the-badge&logo=github&logoColor=F6F1FF&labelColor=17132B&color=6C4AB6" alt="Explore all projects"/></a>
 
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3FA7A3,50:137C8B,100:0D3B45&height=64&section=header&text=CHAPTER%2004%20%C2%B7%20MY%20JOURNEY&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:A78BFA,50:6C4AB6,100:282044&height=64&section=header&text=CHAPTER%2004%20%C2%B7%20MY%20JOURNEY&fontSize=20&fontColor=F6F1FF&fontAlignY=50&animation=fadeIn" alt="Chapter 04 — Experience and Education"/>
 
 <div align="center">
 
@@ -352,7 +352,7 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D3B45,50:137C8B,100:F2B880&height=64&section=header&text=CHAPTER%2005%20%C2%B7%20GITHUB%20INSIGHTS&fontSize=20&fontColor=F2E9D8&fontAlignY=50&animation=fadeIn" alt="Chapter 05 — GitHub Insights"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:282044,50:6C4AB6,100:F4A261&height=64&section=header&text=CHAPTER%2005%20%C2%B7%20GITHUB%20INSIGHTS&fontSize=20&fontColor=F6F1FF&fontAlignY=50&animation=fadeIn" alt="Chapter 05 — GitHub Insights"/>
 
 <div align="center">
 
@@ -365,7 +365,7 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=ujjvalPatel-eng&theme=transparent&hide_border=true&ring=3FA7A3&fire=F2B880&currStreakLabel=3FA7A3&sideLabels=F2E9D8&dates=F2E9D8&background=071E26" width="80%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=ujjvalPatel-eng&theme=transparent&hide_border=true&ring=A78BFA&fire=F4A261&currStreakLabel=A78BFA&sideLabels=F6F1FF&dates=F6F1FF&background=17132B" width="80%" alt="GitHub contribution streak"/>
 
 <br/>
 
@@ -374,7 +374,7 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F2B880,50:3FA7A3,100:0D3B45&height=64&section=header&text=CHAPTER%2006%20%C2%B7%20LET'S%20CONNECT&fontSize=20&fontColor=071E26&fontAlignY=50&animation=fadeIn" alt="Chapter 06 — Let's Connect"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F4A261,50:A78BFA,100:282044&height=64&section=header&text=CHAPTER%2006%20%C2%B7%20LET'S%20CONNECT&fontSize=20&fontColor=17132B&fontAlignY=50&animation=fadeIn" alt="Chapter 06 — Let's Connect"/>
 
 <div align="center">
 
@@ -385,9 +385,9 @@ Let's connect, exchange ideas, and keep learning.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LINKEDIN-UJJVAL%20PATEL-071E26?style=for-the-badge&logo=linkedin&logoColor=F2E9D8&labelColor=071E26&color=137C8B" alt="LinkedIn Ujjval Patel"/></a>
-<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PATELUJJVAL404%40GMAIL.COM-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email Ujjval Patel"/></a>
-<a href="https://github.com/ujjvalPatel-eng"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-071E26?style=for-the-badge&logo=github&logoColor=F2E9D8&labelColor=071E26&color=F2B880" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/ujjval-patel-78b29431b/"><img src="https://img.shields.io/badge/LINKEDIN-UJJVAL%20PATEL-17132B?style=for-the-badge&logo=linkedin&logoColor=F6F1FF&labelColor=17132B&color=6C4AB6" alt="LinkedIn Ujjval Patel"/></a>
+<a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PATELUJJVAL404%40GMAIL.COM-17132B?style=for-the-badge&logo=gmail&logoColor=F6F1FF&labelColor=17132B&color=A78BFA" alt="Email Ujjval Patel"/></a>
+<a href="https://github.com/ujjvalPatel-eng"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-17132B?style=for-the-badge&logo=github&logoColor=F6F1FF&labelColor=17132B&color=F4A261" alt="GitHub profile"/></a>
 
 <br/>
 
@@ -397,7 +397,7 @@ Let's connect, exchange ideas, and keep learning.
 
 Thanks for visiting my profile.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071E26,35:0D3B45,70:137C8B,100:3FA7A3&height=160&section=footer" alt="Decorative footer wave"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,35:282044,70:6C4AB6,100:A78BFA&height=160&section=footer" alt="Decorative footer wave"/>
 
 <sub>DESIGNED IN MARKDOWN · POWERED BY CURIOSITY</sub>
 
