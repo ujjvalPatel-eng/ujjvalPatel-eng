@@ -364,8 +364,6 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ujjvalPatel-eng&show_icons=true&theme=transparent&hide_border=true&title_color=3FA7A3&icon_color=F2B880&text_color=F2E9D8&bg_color=071E26" width="49%" height="180" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjvalPatel-eng&layout=compact&theme=transparent&hide_border=true&title_color=3FA7A3&text_color=F2E9D8&bg_color=071E26" width="49%" height="180" alt="Top languages"/>
 
 <br/>
 
@@ -373,7 +371,6 @@ Course content: CCNA · MCSA 2019 · RHCSA 8
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjvalPatel-eng&bg_color=071E26&color=F2E9D8&line=3FA7A3&point=F2B880&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
