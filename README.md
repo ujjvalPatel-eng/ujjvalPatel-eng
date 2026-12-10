@@ -17,9 +17,6 @@
 <a href="mailto:patelujjval404@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-071E26?style=for-the-badge&logo=gmail&logoColor=F2E9D8&labelColor=071E26&color=3FA7A3" alt="Email me"/></a>
 
 <br/>
-
-<img width="500" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Animated visual"/>
-
 </div>
 
 <br/>
